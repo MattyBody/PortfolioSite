@@ -1,0 +1,12 @@
+{
+  "name": "apollo-data-group-site",
+  "version": "1.0.0",
+  "description": "Marketing site for Apollo Data Group",
+  "scripts": {
+    "build": "eleventy",
+    "dev": "eleventy --serve"
+  },
+  "devDependencies": {
+    "@11ty/eleventy": "^2.0.1"
+  }
+}

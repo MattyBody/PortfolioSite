@@ -1,0 +1,44 @@
+---
+layout: base.njk
+title: Contact
+description: Get in touch about Apollo — portfolio governance software.
+permalink: /contact/
+---
+
+<section class="prose">
+  <span class="eyebrow">CONTACT</span>
+  <h1>Get in touch</h1>
+  <p>Happy to talk through how you handle portfolio governance today, whether or not Apollo turns out to be a fit. No pitch deck required.</p>
+
+  <!--
+    Form submission: this points at Formspree, a free static-form
+    service — no backend needed. Sign up at formspree.io, create a
+    form, and replace YOUR_FORM_ID below with the ID it gives you.
+    Full instructions are in the project README.
+  -->
+  <form class="contact-form" action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    <div>
+      <label for="name">Name</label>
+      <input type="text" id="name" name="name" required>
+    </div>
+    <div>
+      <label for="email">Email</label>
+      <input type="email" id="email" name="email" required>
+    </div>
+    <div>
+      <label for="organisation">Organisation</label>
+      <input type="text" id="organisation" name="organisation">
+    </div>
+    <div>
+      <label for="message">Message</label>
+      <textarea id="message" name="message" required></textarea>
+    </div>
+    <div>
+      <button type="submit" class="btn btn--primary">Send message</button>
+    </div>
+  </form>
+
+  <div class="contact-alt">
+    <p>Or email directly: <a href="mailto:hello@apollodatagroup.com">hello@apollodatagroup.com</a></p>
+  </div>
+</section>
