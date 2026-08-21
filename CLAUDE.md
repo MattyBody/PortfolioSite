@@ -6,7 +6,7 @@ Read this before making changes. It's the persistent context for this repo.
 
 The public marketing site for Apollo Data Group, at `apollodatagroup.com`. Static site, built with Eleventy (11ty) — Markdown/Nunjucks source, plain HTML output, no server or database.
 
-It is **not** the product. The product (Apollo, the portfolio governance platform) is a separate Django app on Railway, at `app.apollodatagroup.com`, with its own repo. This site only markets it and links to it — never merge the two, never add auth, sessions, or a database here.
+It is **not** the product. The product — **Strategy Deployment Planner** — is a separate Django app on Railway, at `app.apollodatagroup.com`, with its own repo. This site only markets it and links to it — never merge the two, never add auth, sessions, or a database here.
 
 ## Commands
 
@@ -61,15 +61,24 @@ If you're asked to restyle something, stay inside this system rather than introd
 
 ## Copy and tone
 
-Plain, direct, board-paper register — short sentences, no hype, no filler adjectives. Apollo is **pre-revenue**: never add customer counts, logos, testimonials, or "trusted by" language that isn't true yet. If asked to add social proof, push back and ask what's actually true to say instead.
+Plain, direct, board-paper register — short sentences, no hype, no filler adjectives. Strategy Deployment Planner is **pre-revenue**: never add customer counts, logos, testimonials, or "trusted by" language that isn't true yet. If asked to add social proof, push back and ask what's actually true to say instead.
 
-Product positioning to stay consistent with: purpose-built governance layer (not a delivery tool with governance bolted on); the human stays the synthesis/judgement layer, Apollo doesn't compute portfolio health automatically; explicitly no task management, no Gantt charts — don't let copy drift toward describing it as a project-delivery tool.
+**Product name:** Strategy Deployment Planner. The company is Apollo Data Group — keep those distinct. Don't call the product "Apollo" or refer to a "portfolio governance platform" or "governance layer" — that was the previous product framing and has been wound back. If you find leftover copy using that framing anywhere, flag it, don't leave it.
+
+**Tagline:** "Efficiency through Simplicity" — the site doesn't try to be a full project-management tool; it stays at the portfolio level.
+
+**The two headline capabilities**, in order of emphasis:
+1. **Canvas view** — the whole portfolio laid out visually, phased over time. Close in spirit to a Gantt chart, so never claim "no Gantt charts" as a differentiator — that line is retired. Describe it as a portfolio-level visual layout instead.
+2. **Resource loading** — team-level capacity, not individual time tracking. Never describe it as timesheets, individual hours, or per-person tracking — that's a real distinction to hold, not just a phrasing preference.
+
+**Still true and still worth saying:** no task management — no subtasks, no assignees, no due-date chasing. That line survives the repositioning even though "no Gantt charts" doesn't.
 
 ## Known open items
 
 - `src/contact.njk` — the form posts to a Formspree placeholder (`YOUR_FORM_ID`). Needs a real Formspree form ID, and the `mailto:hello@apollodatagroup.com` fallback needs to be a real inbox.
 - `src/static/favicon.svg` — placeholder mark, swap when there's a real logo.
-- `docs/getting-started.md` is a stub outline — expand once you're onboarding real customers and know what they actually ask.
+- `docs/getting-started.md` is a stub outline, rewritten for the Canvas View / Resource Loading positioning but not confirmed against the actual product UI or workflow — check it against how setup really works before treating it as accurate, not just before expanding it.
+- The `.grid` / `.tag` feature-card component (colour-dot cards) in `styles.css` was originally built to represent real RAG status (self-reported vs validated) — that distinction no longer applies. Don't reuse it decoratively for arbitrary content; either give it a new meaning that's actually true, or leave it unused.
 
 ## Guardrails
 
